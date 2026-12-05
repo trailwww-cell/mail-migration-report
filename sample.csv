@@ -1,0 +1,7 @@
+route,queue_id,recipient,copies
+新→旧,A0001,old@example.org,1
+新→社外,A0001,out@example.net,
+旧→社外転送,A0002,out@example.net,
+新→新,A0003,new@example.org,2
+旧→新,A0004,new@example.org,
+新→社外再試行,A0005,out@example.net,
